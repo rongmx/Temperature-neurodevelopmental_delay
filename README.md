@@ -20,7 +20,7 @@ Due to data privacy and ethical restrictions, the original study data are **not 
 ## Repository Structure
 - 01_data_preparation.R
 - 02_main_analysis.R
-- 03_sensitivity_analysis.R
+- model_dat_example.csv
 - README.md
 
 ---
